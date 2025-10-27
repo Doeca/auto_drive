@@ -1,0 +1,4 @@
+/mnt/hgfs/Desktop/Course/auto_drive/homework/dotcloud_cali/build/CMakeFiles/rebuild_cache.dir
+/mnt/hgfs/Desktop/Course/auto_drive/homework/dotcloud_cali/build/CMakeFiles/edit_cache.dir
+/mnt/hgfs/Desktop/Course/auto_drive/homework/dotcloud_cali/build/CMakeFiles/ndt_test.dir
+/mnt/hgfs/Desktop/Course/auto_drive/homework/dotcloud_cali/build/CMakeFiles/optimized_icp.dir

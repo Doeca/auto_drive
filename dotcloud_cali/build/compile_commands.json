@@ -1,0 +1,17 @@
+[
+{
+  "directory": "/mnt/hgfs/Desktop/Course/auto_drive/homework/dotcloud_cali/build",
+  "command": "/usr/bin/g++  -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -Dqh_QHpointer -DvtkRenderingContext2D_AUTOINIT=\"1(vtkRenderingContextOpenGL2)\" -DvtkRenderingCore_AUTOINIT=\"3(vtkInteractionStyle,vtkRenderingFreeType,vtkRenderingOpenGL2)\" -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/eigen3 -isystem /usr/include/pcl-1.10 -isystem /usr/include/ni -isystem /usr/include/openni2    -g   -o CMakeFiles/ndt_test.dir/ndt_test.cpp.o -c /mnt/hgfs/Desktop/Course/auto_drive/homework/dotcloud_cali/ndt_test.cpp",
+  "file": "/mnt/hgfs/Desktop/Course/auto_drive/homework/dotcloud_cali/ndt_test.cpp"
+},
+{
+  "directory": "/mnt/hgfs/Desktop/Course/auto_drive/homework/dotcloud_cali/build",
+  "command": "/usr/bin/g++  -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -Dqh_QHpointer -DvtkRenderingContext2D_AUTOINIT=\"1(vtkRenderingContextOpenGL2)\" -DvtkRenderingCore_AUTOINIT=\"3(vtkInteractionStyle,vtkRenderingFreeType,vtkRenderingOpenGL2)\" -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/eigen3 -isystem /usr/include/pcl-1.10 -isystem /usr/include/ni -isystem /usr/include/openni2    -g   -o CMakeFiles/optimized_icp.dir/main.cpp.o -c /mnt/hgfs/Desktop/Course/auto_drive/homework/dotcloud_cali/main.cpp",
+  "file": "/mnt/hgfs/Desktop/Course/auto_drive/homework/dotcloud_cali/main.cpp"
+},
+{
+  "directory": "/mnt/hgfs/Desktop/Course/auto_drive/homework/dotcloud_cali/build",
+  "command": "/usr/bin/g++  -DDISABLE_LIBUSB_1_0 -DDISABLE_PCAP -DDISABLE_PNG -Dqh_QHpointer -DvtkRenderingContext2D_AUTOINIT=\"1(vtkRenderingContextOpenGL2)\" -DvtkRenderingCore_AUTOINIT=\"3(vtkInteractionStyle,vtkRenderingFreeType,vtkRenderingOpenGL2)\" -isystem /usr/include/vtk-7.1 -isystem /usr/include/freetype2 -isystem /usr/include/eigen3 -isystem /usr/include/pcl-1.10 -isystem /usr/include/ni -isystem /usr/include/openni2    -g   -o CMakeFiles/optimized_icp.dir/optimized_ICP_GN.cpp.o -c /mnt/hgfs/Desktop/Course/auto_drive/homework/dotcloud_cali/optimized_ICP_GN.cpp",
+  "file": "/mnt/hgfs/Desktop/Course/auto_drive/homework/dotcloud_cali/optimized_ICP_GN.cpp"
+}
+]
